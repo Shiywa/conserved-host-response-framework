@@ -1,0 +1,4 @@
+{
+  "per_family_q_lt": 0.05,
+  "per_family_abs_log2FC_gt": 0.58
+}

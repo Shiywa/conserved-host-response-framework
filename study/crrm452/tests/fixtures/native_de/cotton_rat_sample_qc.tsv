@@ -1,0 +1,25 @@
+gsm	run	group	groupadult_PBS	groupadult_RSV	groupgeriatric_PBS	groupgeriatric_RSV	contrast_description	full_library_size	filtered_library_size	TMM_factor
+GSM9001691	SRR33669138	adult_PBS	1	0	0	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	24873400	24857515	1.19149287405256
+GSM9001692	SRR33669137	adult_PBS	1	0	0	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	20677390	20664409	1.11971373899407
+GSM9001693	SRR33669136	adult_PBS	1	0	0	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	21127819	21110222	1.12765849298746
+GSM9001694	SRR33669135	adult_PBS	1	0	0	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	23724402	23710537	1.14538488867977
+GSM9001695	SRR33669134	adult_PBS	1	0	0	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	21771387	21759328	1.14253976156226
+GSM9001696	SRR33669133	adult_PBS	1	0	0	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	24008963	23995904	1.14538463644575
+GSM9001700	SRR33669129	adult_RSV	0	1	0	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	17048974	17039175	1.00996922603961
+GSM9001701	SRR33669128	adult_RSV	0	1	0	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	20321953	20310752	0.968538837691265
+GSM9001702	SRR33669127	adult_RSV	0	1	0	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	23410394	23391822	0.963325563364532
+GSM9001697	SRR33669132	adult_RSV	0	1	0	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	23490175	23476847	0.968832143091692
+GSM9001698	SRR33669131	adult_RSV	0	1	0	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	22981901	22968615	0.951855810236818
+GSM9001699	SRR33669130	adult_RSV	0	1	0	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	25679437	25666743	0.969914617709756
+GSM9001709	SRR33669120	geriatric_PBS	0	0	1	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	23881846	23865387	0.964218154364251
+GSM9001710	SRR33669119	geriatric_PBS	0	0	1	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	20271145	20258594	1.1196653022903
+GSM9001711	SRR33669118	geriatric_PBS	0	0	1	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	22489974	22473689	1.14445473083087
+GSM9001712	SRR33669117	geriatric_PBS	0	0	1	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	25026999	25009672	1.14928174065128
+GSM9001713	SRR33669116	geriatric_PBS	0	0	1	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	23969301	23954333	1.05625025947309
+GSM9001714	SRR33669115	geriatric_PBS	0	0	1	0	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	21715451	21701431	1.17335587203484
+GSM9001715	SRR33669114	geriatric_RSV	0	0	0	1	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	20445456	20433523	0.882159513064759
+GSM9001716	SRR33669113	geriatric_RSV	0	0	0	1	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	20765597	20750026	0.8081062363237
+GSM9001717	SRR33669112	geriatric_RSV	0	0	0	1	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	16940597	16931183	0.85080262118821
+GSM9001718	SRR33669111	geriatric_RSV	0	0	0	1	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	17435139	17421146	0.883698234075842
+GSM9001719	SRR33669110	geriatric_RSV	0	0	0	1	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	23331122	23317124	0.760637560069091
+GSM9001720	SRR33669109	geriatric_RSV	0	0	0	1	Equal-weight day-1 RSV versus day-0 PBS contrasts across age strata	17092035	17085204	0.733308915088401

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Conserved Host-Response Framework: CRRM452 study workflows"
+message: "Please cite this version of the CRRM452 analysis software."
+type: software
+version: 0.3.0
+authors:
+  - family-names: "Liu"
+    given-names: "Jing"
+  - family-names: "Wang"
+    given-names: "Shiyou"
+repository-code: "https://github.com/Shiywa/conserved-host-response-framework"
+license: "MIT"

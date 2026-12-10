@@ -1,0 +1,9 @@
+{
+  "locked_at": "2026-12-08T09:27:07.123914+00:00",
+  "discovery_family": 904,
+  "replication_family": 452,
+  "discovery_findings": 124,
+  "sha256": "a22aff84e96067f87befe8a2a4d30c5d10c271c262ab49064b90323bacf110ff",
+  "UK_gene_contrasts_computed": false,
+  "scope": "Freeze full discovery findings, not selected examples; no new CRRM members"
+}

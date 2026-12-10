@@ -1,0 +1,120 @@
+{
+  "snapshot": "crrm452-revision-r1",
+  "execution_date": "2026-12-08",
+  "definition_from_archived_integer_counts": {
+    "tested_background": 9394,
+    "members": 452,
+    "directions": {
+      "down": 124,
+      "up": 328
+    },
+    "identities_and_directions_match": true
+  },
+  "scoring_sections_completed": [
+    "external",
+    "clinical",
+    "clinical_incremental",
+    "Result4_analysis",
+    "Result4_descriptive_analysis",
+    "Result5_analysis",
+    "Result6_analysis"
+  ],
+  "outputs_in_agreement": [
+    {
+      "result": "external/tables/07_primary_response_effects.csv",
+      "rows": 7
+    },
+    {
+      "result": "external/tables/08_primary_functional_effects.csv",
+      "rows": 49
+    },
+    {
+      "result": "external/tables/12_direction_concordance_summary.csv",
+      "rows": 14
+    },
+    {
+      "result": "clinical/tables/09_total_clinical_effects.csv",
+      "rows": 3
+    },
+    {
+      "result": "clinical/tables/17_covariate_adjusted_effects.csv",
+      "rows": 4
+    },
+    {
+      "result": "clinical/tables/19_paired_recovery_effects.csv",
+      "rows": 8
+    },
+    {
+      "result": "clinical/tables/30_covariate_adjusted_branch_sensitivity.csv",
+      "rows": 14
+    },
+    {
+      "result": "clinical_incremental/tables/08_conditional_clinical_models.csv",
+      "rows": 28
+    },
+    {
+      "result": "clinical_incremental/tables/17_measured_composition_models.csv",
+      "rows": 4
+    },
+    {
+      "result": "clinical_incremental/tables/20_descriptive_out_of_fold_comparison.csv",
+      "rows": 4
+    },
+    {
+      "result": "Result4_analysis/results/primary_cellular_effects.csv",
+      "rows": 120
+    },
+    {
+      "result": "Result4_descriptive_analysis/results/atlas_source_relative_localization.csv",
+      "rows": 32
+    },
+    {
+      "result": "Result5_analysis/results/virus_comparison_effects.csv",
+      "rows": 288
+    },
+    {
+      "result": "Result5_analysis/results/locked_gene_replication.csv",
+      "rows": 124
+    },
+    {
+      "result": "Result6_analysis/results/score_effects.csv",
+      "rows": 1632
+    },
+    {
+      "result": "Result6_analysis/results/mouse_identity_composition_effects.csv",
+      "rows": 9
+    },
+    {
+      "result": "Result6_analysis/results/clinical_gene_alignment.csv",
+      "rows": 3
+    },
+    {
+      "result": "airway_interferon_response/airway_IFN_only_effects.tsv",
+      "rows": 40
+    },
+    {
+      "result": "discovery_timepoint_sensitivity/membership_census.tsv",
+      "rows": 5
+    },
+    {
+      "result": "granule_score_prediction/granule_leave_one_profile_out.csv",
+      "rows": 8
+    },
+    {
+      "result": "primary_epithelium",
+      "rows": 12
+    }
+  ],
+  "comparison_tolerances": {
+    "rtol": 1e-08,
+    "atol": 1e-10
+  },
+  "functional_overlap_statistical_check": {
+    "tested_terms": 15828,
+    "recomputed_from_recorded_overlap_counts": [
+      "hypergeometric_p",
+      "global_BH_q"
+    ]
+  },
+  "validation_inputs": "Recorded integer host counts, prepared host expression inputs and the curated cell resource"
+}

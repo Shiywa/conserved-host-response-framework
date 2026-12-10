@@ -1,8 +1,15 @@
-# CRRM388 analysis and scoring code
+# Conserved Host-Response Framework
 
-Code for the current **conserved RSV response module (CRRM)** manuscript.
-Version 0.2.0 uses **388 unique genes, 280 up and 108 down**, and seven
-fixed, overlapping annotation subsets. The current CLI is `crrm388`.
+Version 0.3.0 contains the **452-gene CRRM** analysis for the revision of
+Pathogens manuscript pathogens-4765442. Start with
+[CRRM452 workflows](study/crrm452/README.md) for the discovery refit,
+frozen scoring definition, downstream analyses, figures and input provenance.
+
+## CRRM388 workflows from version 0.2.0
+
+The original conserved RSV response module uses **388 unique genes, 280 up
+and 108 down**, and seven fixed, overlapping annotation subsets. The CLI in
+this section is `crrm388`.
 
 This release contains analysis/plotting code, frozen gene definitions,
 readable configurations, public data/sample manifests, and validation

@@ -1,0 +1,11 @@
+resource_path	bytes	sha256	source_entry	used_for
+CRRM_revision_work/Result4/data/atlas_cell_metadata.parquet	70389462	fa36682a8841efa8da07a527712fe1a32d8b7f7b58e9690cb42dcd71607740fe	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291797	scoring
+DATA/curated_metadata/features/Berg_ALI_var.parquet	801357	9f799458c539052b07cee7f9da4af5e71215c3b1204c98d94d4acb5526a6f02a	https://zenodo.org/records/15705875	scoring
+DATA/curated_metadata/features/CD1c_DC_var.parquet	735642	98254b4cc979286c2518e12dec57b9f6b49cb7527e2da231769c67b14633cf95	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE334417	scoring
+DATA/curated_metadata/features/Infant_PBMC_var.parquet	860746	53a6eb181477db671aa499ea03011f0b57ee09d1dc876b8939ad6830584f9994	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE283746	scoring
+DATA/curated_metadata/features/RelA_mouse_var.parquet	434030	baf64da74232973903819d8dc41e2ab8aa2346ef3f023d229a6b156993065934	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291797	scoring
+DATA/curated_metadata/features/gene_availability/Berg_ALI.npz	156890	9d65657590efd4e805e285dbf8c0f7418b4a301f7ecf2958a593b94f9daae5df	https://zenodo.org/records/15705875	scoring
+DATA/curated_metadata/features/gene_availability/CD1c_DC.npz	156999	3179da5dad9c3fd2eca9f9cf4a2b4a67c06075ff3f3492dc9f53b16eeed7ec47	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE334417	scoring
+DATA/curated_metadata/features/gene_availability/Infant_PBMC.npz	171973	8e6eabd1756aa4c9f066017a01b324250355744d872473ca29532dbd6193b3e9	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE283746	scoring
+DATA/expression/RelA_mouse.h5ad	363594563	1814a2749a8010a51b45a8f6a335e37aef5c87987beb46baaf1e2865ba1ff0ed	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291797	scoring
+DATA/expression/Infant_PBMC.h5ad	2034387494	e00999b9f900f14cd7ed92bcb65490cc6f0f596a98034f8ee3fc980387b3a050	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE283746	Fig. S5 source-subset replay
