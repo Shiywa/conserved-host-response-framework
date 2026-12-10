@@ -1,9 +1,8 @@
 cff-version: 1.2.0
-title: "Conserved Host-Response Framework: CRRM388 study workflows"
-message: "Please cite this software version. Cite the associated CRRM manuscript separately when available."
+title: "Conserved Host-Response Framework: CRRM452 study workflows"
+message: "Please cite this version of the CRRM452 analysis software and the related article."
 type: software
-version: 0.2.0
-date-released: 2026-11-15
+version: 0.3.0
 authors:
   - family-names: "Liu"
     given-names: "Jing"

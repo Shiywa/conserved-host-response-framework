@@ -43,7 +43,15 @@ def main():
                 texts = [z.read(n) for n in z.namelist() if n.endswith(('.xml', '.rels'))]
         assert not any(personal_path.search(s) or secret.search(s) for s in texts), name
         count += 1
-    forbidden_current=[p for p in (root/'study').rglob('*') if p.is_file() and p.suffix in ('.gz','.npz','.xlsx','.h5ad')]
+    # Gene-level discovery fixtures support the CRRM452 definition check.
+    native_de = root/'study/crrm452/tests/fixtures/native_de'
+    definition_fixtures = {
+        native_de/f'{model}_{evidence}.tsv.gz'
+        for model in ('A549','mouse','cotton_rat')
+        for evidence in ('edgeR_QLF','testing_universe')
+    }
+    forbidden_current=[p for p in (root/'study').rglob('*') if p.is_file()
+                       and p.suffix in ('.gz','.npz','.xlsx','.h5ad') and p not in definition_fixtures]
     assert not forbidden_current, 'Current study release contains code/configuration only'
     print(f'PASS: {count} tracked files; {len(assets)} configuration aliases; {len(native)} native scripts; no new matrices/complete result bundles')
 
