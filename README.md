@@ -1,10 +1,13 @@
 # CRRM452 manuscript reproducibility
 
-Reader package [`v0.3.1`](https://github.com/Shiywa/conserved-host-response-framework/releases/tag/v0.3.1).
+Reader package [`v0.3.2`](https://github.com/Shiywa/conserved-host-response-framework/releases/tag/v0.3.2).
 
 This package groups the analysis and figure source by the six Results sections
 of Pathogens manuscript `pathogens-4765442`. The frozen module contains 452 genes,
 including 328 upregulated and 124 downregulated genes.
+
+The manuscript's co-first authors are Jing Liu, Zhenhui Gu, and Ru Xue.
+[Software citation](CITATION.cff) · [MIT license](LICENSE)
 
 ## Read the source in manuscript order
 
@@ -45,7 +48,3 @@ The restored README lists commands for refitting discovery models, replaying
 the downstream analyses, and rendering all figures with the corresponding
 prepared inputs. The hamster workbook and individual-level covariates are
 obtained under the access terms in the input guide.
-
-The source analysis is frozen at tag `v0.3.0`, commit
-`bcb2067cb623f08df47a705c018100314bacdba3`. [Source release](https://github.com/Shiywa/conserved-host-response-framework/releases/tag/v0.3.0)
-· [Source version DOI](https://doi.org/10.5281/zenodo.25039495)

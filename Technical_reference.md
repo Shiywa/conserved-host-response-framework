@@ -11,14 +11,14 @@ checksums. Use Zenodo record 15953852 to request the hamster count workbook.
 
 ## README.md
 
-<!-- source-file {"path":"README.md","bytes":3453,"sha256":"9963c7a10f6bf7daa6083318503eb384d3315ded5804120bcc8800379595f80d"} -->
+<!-- source-file {"path":"README.md","bytes":3468,"sha256":"70ae993687d01d294588c12b424c30797042662ef7259df0040efd1564ac8ed5"} -->
 ~~~~~~~~markdown
 # CRRM452 manuscript reproducibility
 
 This package follows the six Results sections of Pathogens manuscript
 `pathogens-4765442`. The fixed CRRM contains 452 genes, including 328 upregulated and
-124 downregulated. The [frozen source release](https://github.com/Shiywa/conserved-host-response-framework/releases/tag/v0.3.0)
-is commit `bcb2067cb623f08df47a705c018100314bacdba3`.
+124 downregulated. The manuscript's co-first authors are Jing Liu, Zhenhui Gu,
+and Ru Xue. [Reader release v0.3.2](https://github.com/Shiywa/conserved-host-response-framework/releases/tag/v0.3.2).
 
 ## Find the script by result or figure
 
@@ -312,15 +312,13 @@ and the Table S9 gene evidence can be inspected in the
 
 ## docs/THIRD_PARTY_NOTICES.md
 
-<!-- source-file {"path":"docs/THIRD_PARTY_NOTICES.md","bytes":1255,"sha256":"355f48411d11d8ff88105073cdbbaa75951b42c8dd9e5862e65008148563c3c9"} -->
+<!-- source-file {"path":"docs/THIRD_PARTY_NOTICES.md","bytes":1202,"sha256":"1ead97e7ddba59a4c821999a829b9ee9197b5c47b783e8d638f8db6dc7fae5ce"} -->
 ~~~~~~~~markdown
 # Code and data provenance
 
 The repository's MIT copyright notice covers the original software and
-documentation distributed with this release. The archived code retains the
-software authors and copyright attribution recorded in v0.2.0 and in the
-CRRM452 analysis candidate. The publication's author list is recorded in the
-article.
+documentation distributed with this release. Jing Liu is listed in the [software citation](../CITATION.cff).
+The manuscript's co-first authors are Jing Liu, Zhenhui Gu, and Ru Xue.
 
 Frozen gene evidence, score definitions, and testing summaries are study
 artifacts. The human–mouse projection derives from Igor Dolgalev's babelgene
@@ -1228,11 +1226,11 @@ workflows/build_manuscript_tables.py	Manuscript assembly / supplementary table p
 
 ## SHA256SUMS
 
-<!-- source-file {"path":"SHA256SUMS","bytes":16348,"sha256":"a9144ae90843335c616b33cd62e5e468e6f053f2907df2f7a1d4726e877d6a46"} -->
+<!-- source-file {"path":"SHA256SUMS","bytes":16348,"sha256":"13f13cd03864a9f41683cbbfbe155add00865988aeb66f0dc2c8f41cf7b18f57"} -->
 ~~~~~~~~text
-7dda6e14f656a82aea2ec72491dc24307f5f7432f2ce7f97ccfda243346d02ef  CITATION.cff
+379c40f7c0f306315f87b23d9e9ddf07e66b9a488c60047fd14140a7d6c0a89d  CITATION.cff
 ca0d15d4b8dc218f9e961602b9d78d84022a1cbee964d6d8722f54a160ecc96d  LICENSE
-9963c7a10f6bf7daa6083318503eb384d3315ded5804120bcc8800379595f80d  README.md
+70ae993687d01d294588c12b424c30797042662ef7259df0040efd1564ac8ed5  README.md
 bc87e7f3aea88a325e7d89bfbaa74f7242d5d37503b50f493cb669e6c14d3810  data/CRRM452_directional_members.csv
 3f9f43382bf321a83fdc6ab5576f76fc6fee226625fc5d0c056464d8776b3710  data/CRRM452_expanded_pool.csv
 a946a1fc7496ac6c01041c8b639ce6e1c24339492c2cde4d7c6a1e1eda22d90f  data/CRRM452_functional_branches.csv
@@ -1258,7 +1256,7 @@ e965694e908b451e50c0620d32a6ffff9d08f9561f276f6fcdc68d001d66298a  data/joint_tes
 a8c425081201941f65a97667a95bbf0abb6df0744439b5db1afee6c7d28658e7  data/mouse_human_babelgene22.9_one_to_one.csv
 66d1883f6e0892f29f1ee3c8dc74fd93244a2df633fc58497810bac2cd59666f  docs/INPUTS.md
 83aa54c646148bba1863f262feeb5d5b446dd6f5f04126aa2454e2b7837e5d6b  docs/SUPPLEMENTARY_WORKFLOWS.md
-355f48411d11d8ff88105073cdbbaa75951b42c8dd9e5862e65008148563c3c9  docs/THIRD_PARTY_NOTICES.md
+1ead97e7ddba59a4c821999a829b9ee9197b5c47b783e8d638f8db6dc7fae5ce  docs/THIRD_PARTY_NOTICES.md
 7d1672b859db9ad8d375b656d833666cb02389e47366adf84c3df6421bcda2fd  docs/environment/ENVIRONMENT.md
 cad658a970f836efd24489810c1e57da9792b06988fc39ab71409cd46b789d50  docs/environment/discovery-R-sessionInfo.txt
 5569feaf5053d3c50d11b4f1df073c0ecb5df3715c4015dbe4f25237e6b63a27  docs/environment/requirements-figures.txt
@@ -1362,20 +1360,29 @@ ac7dc5edef837a251f402150f8c6ae95078e003de91754d0e0d7d8102ee689cb  workflows/veri
 ~~~~~~~~
 
 
-## Source-release citation metadata
+## Software citation metadata
 
-<!-- source-file {"path":"CITATION.cff","bytes":389,"sha256":"7dda6e14f656a82aea2ec72491dc24307f5f7432f2ce7f97ccfda243346d02ef"} -->
+<!-- source-file {"path":"CITATION.cff","bytes":828,"sha256":"379c40f7c0f306315f87b23d9e9ddf07e66b9a488c60047fd14140a7d6c0a89d"} -->
 ~~~~~~~~text
 cff-version: 1.2.0
-title: "Conserved Host-Response Framework: CRRM452 study workflows"
-message: "Please cite this version of the CRRM452 analysis software."
+title: "Conserved Host-Response Framework: CRRM452 analysis for pathogens-4765442"
+message: "Please cite the archived version of the CRRM452 manuscript reproducibility package."
 type: software
-version: 0.3.0
+version: 0.3.2
+date-released: "2026-12-10"
+abstract: >-
+  Reader package for the 452-gene CRRM analysis reported in the revised
+  Pathogens manuscript pathogens-4765442. Source files follow Results 1–6
+  and include the figure and table workflows, environment specifications,
+  checksummed inputs, and bundled gene-level evidence and aggregate table data.
 authors:
   - family-names: "Liu"
     given-names: "Jing"
-  - family-names: "Wang"
-    given-names: "Shiyou"
 repository-code: "https://github.com/Shiywa/conserved-host-response-framework"
 license: "MIT"
+keywords:
+  - "CRRM452"
+  - "respiratory syncytial virus"
+  - "host transcriptomics"
+  - "reproducibility"
 ~~~~~~~~
