@@ -1,29 +1,26 @@
 # Conserved Host-Response Framework
 
-Version 0.3.0 contains the **452-gene CRRM** analysis for the revision of
-*Pathogens* manuscript `pathogens-4765442`. The frozen module includes
-328 upregulated and 124 downregulated genes.
+The **452-gene CRRM** analysis accompanies the revision of *Pathogens*
+manuscript `pathogens-4765442`. The frozen module includes 328 upregulated
+and 124 downregulated genes.
 
-[GitHub Release v0.3.0](https://github.com/Shiywa/conserved-host-response-framework/releases/tag/v0.3.0) ·
-[Zenodo version DOI 10.5281/zenodo.25039495](https://doi.org/10.5281/zenodo.25039495)
+[36-file reader release v0.3.1](https://github.com/Shiywa/conserved-host-response-framework/releases/tag/v0.3.1) ·
+[Zenodo version DOI 10.5281/zenodo.25046158](https://doi.org/10.5281/zenodo.25046158)
 
-Frozen commit `bcb2067cb623f08df47a705c018100314bacdba3`.
+Frozen release commit `3f52900b6a9ba8f3a259c2f10f7726808d6d3a1c`.
 
 ## Reproduce the CRRM452 analysis
 
-The bundled evidence supports verifying the frozen gene membership and
-directions and reproducing Figure S8. The discovery refit starts from
-integer count matrices. Downstream replay uses the prepared inputs
-documented in the study package.
+The reader package follows Results 1–6 and indexes the scripts by figure and
+table. The bundled evidence supports verifying membership and directions
+and reproducing Figure S8. Refitting and downstream replay use the matching
+inputs listed in the technical reference.
 
-- [CRRM452 workflows and commands](study/crrm452/README.md)
-- [Input sources, access, and preparation](study/crrm452/INPUTS.md)
-- [Software environments](study/crrm452/environment/ENVIRONMENT.md)
+- [Reader guide and Figure/Table index](https://github.com/Shiywa/conserved-host-response-framework/blob/v0.3.1/README.md)
+- [Results 1–6 source documents](https://github.com/Shiywa/conserved-host-response-framework/tree/v0.3.1/results)
+- [Input sources and software environments](https://github.com/Shiywa/conserved-host-response-framework/blob/v0.3.1/Technical_reference.md)
 
-## Citation and license
-
-[Software citation](CITATION.cff) · [MIT license](LICENSE) ·
-[Third-party notices](study/crrm452/THIRD_PARTY_NOTICES.md)
+[Software citation](https://github.com/Shiywa/conserved-host-response-framework/blob/v0.3.1/CITATION.cff) · [MIT license](https://github.com/Shiywa/conserved-host-response-framework/blob/v0.3.1/LICENSE)
 
 Earlier 388-gene CRRM workflows are available in
 [v0.2.0](https://github.com/Shiywa/conserved-host-response-framework/releases/tag/v0.2.0).
