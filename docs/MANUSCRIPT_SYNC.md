@@ -25,7 +25,7 @@ an unpushed local identifier.
 - State reproduction scope as saved-evidence construction, processed-input
   scoring/clinical replay, and figure/table generation/export. Do not describe
   this release as a new raw-data or full multi-million-cell integration run.
-- Software authors remain Liu Jing and Wang Shiyou; manuscript authorship and
+- The software citation lists Jing Liu; manuscript authorship and
   eventual publication metadata are separate. No manuscript DOI is asserted.
 
 - The current release distributes code/configurations/definitions and validation summaries. It does not distribute the processed-input bundle, full source tables, or workbooks. Real-data replay was executed locally; public CI uses core tests and an explicitly synthetic example.

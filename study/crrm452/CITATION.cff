@@ -6,7 +6,5 @@ version: 0.3.0
 authors:
   - family-names: "Liu"
     given-names: "Jing"
-  - family-names: "Wang"
-    given-names: "Shiyou"
 repository-code: "https://github.com/Shiywa/conserved-host-response-framework"
 license: "MIT"

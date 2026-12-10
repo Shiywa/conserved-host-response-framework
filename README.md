@@ -20,7 +20,7 @@ inputs listed in the technical reference.
 - [Results 1–6 source documents](https://github.com/Shiywa/conserved-host-response-framework/tree/v0.3.1/results)
 - [Input sources and software environments](https://github.com/Shiywa/conserved-host-response-framework/blob/v0.3.1/Technical_reference.md)
 
-[Software citation](https://github.com/Shiywa/conserved-host-response-framework/blob/v0.3.1/CITATION.cff) · [MIT license](https://github.com/Shiywa/conserved-host-response-framework/blob/v0.3.1/LICENSE)
+[Software citation (Jing Liu)](CITATION.cff) · [MIT license](https://github.com/Shiywa/conserved-host-response-framework/blob/v0.3.1/LICENSE)
 
 Earlier 388-gene CRRM workflows are available in
 [v0.2.0](https://github.com/Shiywa/conserved-host-response-framework/releases/tag/v0.2.0).
