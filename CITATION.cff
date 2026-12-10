@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: "Conserved Host-Response Framework: CRRM452 analysis for pathogens-4765442"
 message: "Please cite the archived version of the CRRM452 manuscript reproducibility package."
 type: software
-version: 0.3.1
+version: 0.3.2
 date-released: "2026-12-10"
 abstract: >-
   Reader package for the 452-gene CRRM analysis reported in the revised
@@ -14,7 +14,7 @@ authors:
     given-names: "Jing"
 repository-code: "https://github.com/Shiywa/conserved-host-response-framework"
 license: "MIT"
-doi: "10.5281/zenodo.25046158"
+doi: "10.5281/zenodo.25047477"
 keywords:
   - "CRRM452"
   - "respiratory syncytial virus"

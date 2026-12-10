@@ -4,7 +4,7 @@
   "creators": [
     {"name": "Liu, Jing"}
   ],
-  "version": "0.3.0",
+  "version": "0.3.2",
   "upload_type": "software",
   "license": "MIT",
   "keywords": ["CRRM452", "respiratory syncytial virus", "host transcriptomics", "reproducibility"]
