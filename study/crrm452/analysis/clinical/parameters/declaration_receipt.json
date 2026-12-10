@@ -1,7 +1,0 @@
-{
-  "plan_sha256": "fa705f9df1f1510bdcd5ce99233bbc7021be51359a5ec325c0dc0fbeba5a88cf",
-  "core_sha256": "a6d45a6a0fe5818f4215474fdf6fac7caa5207ab3182484027d885b10764652f",
-  "branches_sha256": "82c72f51d9955899fd06c31439948f40b267f0b98aa6084b030d96b9de0b9030",
-  "declared_at": "2026-11-12T12:05:41.017736+00:00",
-  "before_new_clinical_388_scores": true
-}

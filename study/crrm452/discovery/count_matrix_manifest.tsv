@@ -1,4 +1,0 @@
-model	path	sha256
-A549	A549/host_integer_counts.tsv.gz	58c4b8e4c5c2406ded35f695427b0f900b1b07eb7e045395bb73eaf5084d2e07
-mouse	mouse/host_integer_counts.tsv.gz	7963e21d50ea266e07364cfec88087fe757ed5adedc6ea896f8df3a88610a169
-cotton_rat	cotton_rat/host_integer_counts.tsv.gz	d5c38666fe938c1a4a0217e3e49889a72b918c67af03d33e172c0a2af6c6f30b
